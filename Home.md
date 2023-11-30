@@ -1,4 +1,5 @@
 Welcome to the consulta-1bim-MathiusMendoza wiki!
+
 **# CONSULTA 01**
 ## La función input()-Pythom
 ### La función input() permite obtener texto escrito por teclado. Al llegar a la función, el programa se detiene esperando que se escriba algo y se pulse la tecla Intro(Enter).
